@@ -13,5 +13,4 @@ password: qwe123
 
 1. axios
 2. zustand
-3. tanstack query
-4. react-route-dom
+3. react-route-dom
